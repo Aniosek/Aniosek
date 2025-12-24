@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tycoon Mansion</title>
+  <link rel="stylesheet" href="./Game/styles.css" />
+</head>
+<body>
+  <div class="menuOverlay" id="startMenu" aria-label="Menu startowe" role="dialog" aria-modal="true">
+    <div class="menuCard">
+      <div class="menuTitle">Tycoon Mansion</div>
+      <div class="menuSubtitle" id="menuSubtitle">Zbuduj gospodarkę. Utrzymuj pracowników jedzeniem. Ulepszaj do Lv 20.</div>
+
+      <div class="menuActions">
+        <button class="btn" id="btn-new" type="button">Nowa gra</button>
+        <button class="btn" id="btn-continue" type="button">Kontynuuj</button>
+        <button class="btn" id="btn-menu-ach" type="button">Osiągnięcia</button>
+      </div>
+
+      <div class="menuAch" id="menuAch" hidden>
+        <div class="row">
+          <div class="kv"><div class="kv__label">Lista osiągnięć</div></div>
+          <div class="pill" id="menuAchCount">0/0</div>
+        </div>
+        <div class="achList" id="menuAchList"></div>
+      </div>
+
+      <div class="muted" style="margin-top:12px">
+        Sterowanie: klik na kratkę (budowa), strzałki (postać).
+      </div>
+    </div>
+  </div>
+
+  <div class="menuOverlay" id="inGameMenu" style="display: none;" aria-label="Menu gry" role="dialog" aria-modal="true">
+    <div class="menuCard">
+      <div class="menuTitle">Menu</div>
+      <div class="menuSubtitle">Gra jest zapauzowana</div>
+
+      <div class="menuAch">
+        <div class="row">
+          <div class="kv"><div class="kv__label">Osiągnięcia</div></div>
+          <div class="pill" id="inGameAchCount">0/0</div>
+        </div>
+        <div class="achList" id="inGameAchList"></div>
+      </div>
+
+      <div class="menuActions">
+        <button class="btn" id="btn-resume" type="button">Wróć do gry</button>
+        <button class="btn" id="btn-menu-save" type="button">Zapisz</button>
+        <button class="btn" id="btn-menu-exit" type="button">Wyjść do menu</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar__left">
+      <div class="brand"><img src="./Game/Logo.png" alt="Tycoon" style="height: 24px; cursor: pointer;" /></div>
+      <div class="stat" id="stat-day">Dzień: 1</div>
+      <div class="stat" id="stat-money">$0</div>
+      <div class="stat" id="stat-event" style="display:none; background: #FF6B6B; color: white;"></div>
+    </div>
+    <div class="topbar__right">
+      <button class="btn" id="btn-menu" type="button">Menu</button>
+      <button class="btn" id="btn-save" type="button">Zapisz</button>
+      <button class="btn" id="btn-reset" type="button">Reset</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="viewport">
+      <canvas id="game" width="768" height="512" aria-label="Mapa gry" role="img"></canvas>
+      <div class="hint" id="hint">
+        Kliknij kratkę, aby postawić budynek. Poruszaj postacią strzałkami.
+      </div>
+    </section>
+
+    <aside class="panel">
+      <div class="card">
+        <div class="card__title">Zasoby</div>
+        <div class="resources" id="resources"></div>
+      </div>
+
+      <div class="card">
+        <div class="card__title">Sklep</div>
+        <div class="shop" id="shop"></div>
+      </div>
+
+      <div class="card">
+        <div class="card__title">Badania</div>
+        <div class="shop" id="research"></div>
+      </div>
+
+      <div class="card">
+        <div class="card__title">Zadania 🎯</div>
+        <div class="quests" id="quests"></div>
+      </div>
+
+      <div class="card">
+        <div class="card__title">Pracownicy</div>
+        <div class="workers" id="workers"></div>
+      </div>
+
+      <div class="card">
+        <div class="card__title">Budynek (wybrany)</div>
+        <div class="building" id="building"></div>
+      </div>
+
+      <div class="card">
+        <div class="card__title">Postać</div>
+        <div class="character" id="character"></div>
+      </div>
+
+      <div class="card">
+        <div class="card__title">Osiągnięcia</div>
+        <div class="achievements" id="achievements"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script type="module" src="./Game/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+- Project: Browser tycoon game in vanilla HTML/CSS/JS (no build step).
+- Keep UX minimal: single page, canvas map + side panel.
+- Assets: use simple in-repo SVG sprites; no external downloads.
+- Persist game state in localStorage.
+- Target: runs by opening via a local HTTP server (not file://).
