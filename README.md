@@ -1,47 +1,22 @@
-# Tycoon Mansion
+# Cześć, jestem Aniosek
 
-Gra tycoonowa w przeglądarce - buduj, zarządzaj zasobami i rozwijaj swoją gospodarkę!
+Jestem początkującym game devem. Zacząłem uczyć się programowania i tworzenia gier w latach 2024–2025, więc nadal mam sporo do odkrycia. Nie udaję eksperta — po prostu lubię budować własne rzeczy, sprawdzać, co działa, i poprawiać je krok po kroku.
 
-## 🎮 Funkcje
+Najbardziej inspirują mnie survivale, **Skyrim** oraz gry próbujące pokazać zwyczajne życie w świecie, który reaguje na gracza. W jednej grze podoba mi się rzemiosło, w innej handel, budowanie, przetrwanie albo rozwój postaci. Zawsze bolało mnie, że te dobre mechaniki rzadko naprawdę się łączą. Dlatego próbuję stworzyć grę, w którą sam chciałbym zagrać — taką, gdzie można zostać rzemieślnikiem, górnikiem, budowniczym czy handlarzem, a nie tylko kolejnym bohaterem od zabijania wszystkiego po drodze.
 
-- **Budowanie**: 8 typów budynków (tartak, kamieniołom, farma, dom, rynek, piekarnia, kopalnia złota, magazyn)
-- **System pracowników**: Zarządzaj populacją i przydzielaj pracowników do budynków
-- **Ulepszenia**: 20 poziomów dla każdego budynku
-- **Badania**: Odblokowuj ulepszenia globalne
-- **Zadania**: 9 questów z nagrodami
-- **Pory roku**: 4 sezony wpływające na rozgrywkę (Wiosna, Lato, Jesień, Zima)
-- **Losowe wydarzenia**: 10 różnych eventów (gorączka złota, bandyci, susza, urodzaj i więcej!)
-- **Achievementy**: 30+ osiągnięć do zdobycia
-- **Easter Eggi**: Sekretn kody i ukryte funkcje! 🛸
-- **Offline progress**: Gra generuje zasoby gdy jesteś offline (max 12h)
-- **Autosave**: Automatyczny zapis co 15 sekund
+## Nad czym pracuję
 
-## 🚀 Uruchomienie
+- [**GearSoul**](https://github.com/Aniosek/GearSoul-Playtest) — mój największy projekt. Multiplayerowy survival w Unreal Engine 5.8, oparty na fizycznych przedmiotach, pracy graczy, profesjach, budowaniu, handlu i świecie bez zastępczych NPC. Publiczne wersje testowe są dostępne w Releases.
+- [**ArtariaCPP v3**](https://github.com/Aniosek/ArtariaCPP_v3_Project) — projekt w C++, przy którym ćwiczę architekturę kodu i rozwijanie większego pomysłu etapami.
+- [**Python RPG Game**](https://github.com/Aniosek/python-rpg-game) — wcześniejszy projekt RPG i nauka programowania w Pythonie.
+- **Tycoon Mansion** — przeglądarkowa gra ekonomiczna napisana w JavaScript, z budowaniem, pracownikami, badaniami, zadaniami i zapisem lokalnym. Kod i pliki gry znajdują się również w tym repozytorium profilu.
 
-1. Otwórz terminal w folderze projektu
-2. Uruchom lokalny serwer HTTP:
-   ```bash
-   python -m http.server 8000
-   # lub
-   py -m http.server 8000
-   ```
-3. Wejdź na: `http://localhost:8000/`
+## Czego używam
 
-Zatrzymanie: `Ctrl+C` w terminalu
+- C++
+- JavaScript
+- Python
+- Unreal Engine 5.8
+- Git i GitHub
 
-## 🎯 Sterowanie
-
-- **Strzałki**: Poruszanie postacią po mapie
-- **Klik na kratkę**: Postaw wybrany budynek
-- **Menu**: Pauza, osiągnięcia, zapis gry
-
-## 🏗️ Technologie
-
-- Vanilla JavaScript (ES6 modules)
-- Canvas API
-- LocalStorage (zapis gry)
-- Bez frameworków - czysty JS!
-- Panel „Sklep”: wybór budynku do stawiania
-- Panel „Pracownicy”: przydział pracowników do budynków
-- „Zapisz”: zapis stanu gry
-- „Reset”: wyczyszczenie zapisu i restart
+Tworzę te projekty przede wszystkim dla frajdy i nauki. Każda kolejna wersja jest dla mnie okazją, żeby zrobić coś trochę lepiej niż poprzednio.
